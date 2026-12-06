@@ -11,7 +11,7 @@
                 <div class="col card-header d-flex justify-content-between pl-1 pl-md-3 border-0">
                     <div>
                         {% capture post_author %}
-                        <a aria-label="Click to open the rss feed" href="{{ post.rss }}">
+                        <a class="feed-author" aria-label="Click to open the rss feed" href="{{ post.rss }}">
                             {{ post.author }}
                             {% include icons/feed.svg %}
                         </a>
