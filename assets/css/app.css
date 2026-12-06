@@ -60,6 +60,16 @@ a, a:hover {
     color: #EC1F27;
 }
 
+.card-header a.feed-author,
+.card-body > h2 > a,
+.roller-item a[href] {
+    color: #B01822;
+}
+
+.roller-item a[href] {
+    text-decoration: underline;
+}
+
 h2 {
     font-weight: bold;
 }
