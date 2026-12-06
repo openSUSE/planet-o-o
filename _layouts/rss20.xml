@@ -12,7 +12,7 @@
     {% for post in paginator.posts %}
     <item>
       <guid isPermaLink="{% if post.guid contains '://' %}true{% else %}false{% endif %}">{{ post.guid | xml_escape }}</guid>
-      <dc:creator>{{ post.author }}</dc:creator>
+      <dc:creator>{{ post.author | xml_escape }}</dc:creator>
       <title>{{ post.title | xml_escape }}</title>
       <pubDate>{{ post.created_at | date_to_rfc822 }}</pubDate>
       <link>{{ post.original_link | xml_escape }}</link>

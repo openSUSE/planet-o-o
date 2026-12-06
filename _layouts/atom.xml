@@ -16,7 +16,7 @@
   <entry>
     <id>{{ post.guid | xml_escape }}</id>
     <author>
-      <name>{{ post.author }}</name>
+      <name>{{ post.author | xml_escape }}</name>
       <uri>{{ post.link | xml_escape }}</uri>
     </author>
     <published>{{ post.created_at | date_to_xmlschema }}</published>
