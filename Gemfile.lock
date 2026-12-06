@@ -35,7 +35,7 @@ GEM
       uri (>= 0.13.1)
     activityutils (0.1.2)
       logutils (>= 0.6.1)
-    addressable (2.9.1)
+    addressable (2.10.0)
       public_suffix (>= 2.0.2, < 8.0)
     ast (2.4.3)
     base64 (0.3.0)
